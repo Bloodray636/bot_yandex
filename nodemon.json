@@ -1,0 +1,13 @@
+{
+  "ignore": [
+    "bot_logs.json",
+    "bot_logs.json.backup-*",
+    "services/bot_logs.json",
+    "services/bot_logs.json.backup-*"
+  ],
+  "watch": [
+    "bot.js",
+    "services/*.js"
+  ],
+  "ext": "js,json"
+}

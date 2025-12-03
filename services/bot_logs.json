@@ -1,0 +1,1971 @@
+[
+  {
+    "id": "mi9c2d83mrolcmtvywj",
+    "timestamp": "2025-11-21T20:49:13.587Z",
+    "messageId": 986,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "тут?",
+    "messageType": "find_metrica",
+    "result": "not_found",
+    "url": "https://тут?",
+    "error": "Request failed with status code 403"
+  },
+  {
+    "id": "mi9c3aie55z13tlmv3x",
+    "timestamp": "2025-11-21T20:49:56.726Z",
+    "messageId": 989,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "https://xn--e1agfbcn5b7am.xn--80acgfbsl1azdqr.xn--p1ai",
+    "messageType": "command_microdata",
+    "result": "success",
+    "url": "https://xn--e1agfbcn5b7am.xn--80acgfbsl1azdqr.xn--p1ai",
+    "analysisResult": {
+      "jsonLdCount": 0,
+      "microdataFound": false,
+      "openGraphCount": 0,
+      "markupQuality": "weak"
+    }
+  },
+  {
+    "id": "mi9c3shgp2rjfuj6fs",
+    "timestamp": "2025-11-21T20:50:20.020Z",
+    "messageId": 992,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "https://щелкунчик.екатеринбург.рф",
+    "messageType": "find_metrica",
+    "result": "success",
+    "url": "https://щелкунчик.екатеринбург.рф",
+    "counterId": "40617785",
+    "position": "конец",
+    "ecommerce": {
+      "enabled": true,
+      "type": "dataLayer",
+      "dataLayer": true,
+      "details": "Настроен через dataLayer, Обнаружен dataLayer"
+    },
+    "usedProxy": "https://api.codetabs.com/v1/proxy?quest="
+  },
+  {
+    "id": "mi9cbjk00l1ajfl8gxh",
+    "timestamp": "2025-11-21T20:56:21.696Z",
+    "messageId": 995,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "/start",
+    "messageType": "command_start",
+    "result": "success"
+  },
+  {
+    "id": "mi9cbr8dm4flf5bg37",
+    "timestamp": "2025-11-21T20:56:31.645Z",
+    "messageId": 998,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "https://щелкунчик.екатеринбург.рф",
+    "messageType": "find_metrica",
+    "result": "success",
+    "url": "https://щелкунчик.екатеринбург.рф",
+    "counterId": "40617785",
+    "position": "конец",
+    "ecommerce": {
+      "enabled": true,
+      "type": "dataLayer",
+      "dataLayer": true,
+      "details": "Настроен через dataLayer, Обнаружен dataLayer"
+    },
+    "usedProxy": "https://api.codetabs.com/v1/proxy?quest="
+  },
+  {
+    "id": "mi9cbx7mnl5sahn1yu",
+    "timestamp": "2025-11-21T20:56:39.394Z",
+    "messageId": 1001,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "https://щелкунчик.екатеринбург.рф",
+    "messageType": "command_microdata",
+    "result": "success",
+    "url": "https://щелкунчик.екатеринбург.рф",
+    "analysisResult": {
+      "url": "https://щелкунчик.екатеринбург.рф",
+      "jsonLd": [],
+      "microdata": {
+        "found": false,
+        "items": []
+      },
+      "openGraph": [],
+      "errors": [
+        "Ошибка загрузки: unable to verify the first certificate"
+      ],
+      "markupQuality": "weak"
+    }
+  },
+  {
+    "id": "mi9ckekc24hx53aghgij",
+    "timestamp": "2025-11-21T21:03:15.132Z",
+    "messageId": 1008,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "/start",
+    "messageType": "command_start",
+    "result": "success"
+  },
+  {
+    "id": "mihpig5t940smj7z5x8",
+    "timestamp": "2025-11-27T17:27:48.305Z",
+    "messageId": 1021,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "/start",
+    "messageType": "command_start",
+    "result": "success"
+  },
+  {
+    "id": "mihpiw3rebuaw78h0c9",
+    "timestamp": "2025-11-27T17:28:08.967Z",
+    "messageId": 1023,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "https://вадим.мазур.рф/stranitsy/obo-mne",
+    "messageType": "seo_analysis",
+    "result": "success",
+    "url": "https://вадим.мазур.рф/stranitsy/obo-mne"
+  },
+  {
+    "id": "mihpmycirr224ithqbk",
+    "timestamp": "2025-11-27T17:31:18.498Z",
+    "messageId": 1026,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "https://вадим.мазур.рф",
+    "messageType": "seo_analysis",
+    "result": "success",
+    "url": "https://вадим.мазур.рф"
+  },
+  {
+    "id": "mihptidepzi6bzou47",
+    "timestamp": "2025-11-27T17:36:24.386Z",
+    "messageId": 1029,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "https://вадим.мазур.рф",
+    "messageType": "seo_analysis",
+    "result": "success",
+    "url": "https://вадим.мазур.рф"
+  },
+  {
+    "id": "mihqgvv7e5occsyabqd",
+    "timestamp": "2025-11-27T17:54:34.963Z",
+    "messageId": 1034,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "https://щелкунчик.екатеринбург.рф",
+    "messageType": "seo_analysis",
+    "result": "success",
+    "url": "https://щелкунчик.екатеринбург.рф"
+  },
+  {
+    "id": "miht5g6vyvlmejwn8d",
+    "timestamp": "2025-11-27T19:09:40.279Z",
+    "messageId": 1037,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "https://вадим.мазур.рф",
+    "messageType": "seo_analysis",
+    "result": "success",
+    "url": "https://вадим.мазур.рф"
+  },
+  {
+    "id": "mihtbcnqo70jeyni3z8",
+    "timestamp": "2025-11-27T19:14:15.638Z",
+    "messageId": 1040,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "https://вадим.мазур.рф",
+    "messageType": "seo_analysis",
+    "result": "success",
+    "url": "https://вадим.мазур.рф"
+  },
+  {
+    "id": "mihtcm3vjkqz7kp78o",
+    "timestamp": "2025-11-27T19:15:14.539Z",
+    "messageId": 1043,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "https://вадим.мазур.рф",
+    "messageType": "seo_analysis",
+    "result": "success",
+    "url": "https://вадим.мазур.рф"
+  },
+  {
+    "id": "mihtdx7ym4yruaen1q",
+    "timestamp": "2025-11-27T19:16:15.598Z",
+    "messageId": 1046,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "https://вадим.мазур.рф",
+    "messageType": "seo_analysis",
+    "result": "success",
+    "url": "https://вадим.мазур.рф"
+  },
+  {
+    "id": "mihturfsp1ymjruj25n",
+    "timestamp": "2025-11-27T19:29:21.256Z",
+    "messageId": 1049,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "https://вадим.мазур.рф",
+    "messageType": "seo_analysis",
+    "result": "success",
+    "url": "https://вадим.мазур.рф"
+  },
+  {
+    "id": "mihuc8vkj1tsskhwgnf",
+    "timestamp": "2025-11-27T19:42:57.008Z",
+    "messageId": 1052,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "https://вадим.мазур.рф",
+    "messageType": "seo_analysis",
+    "result": "success",
+    "url": "https://вадим.мазур.рф"
+  },
+  {
+    "id": "mihut6vv33mdvkeg174",
+    "timestamp": "2025-11-27T19:56:07.579Z",
+    "messageId": 1060,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "/start",
+    "messageType": "command_start",
+    "result": "success"
+  },
+  {
+    "id": "mihutkynu5sol21zjln",
+    "timestamp": "2025-11-27T19:56:25.823Z",
+    "messageId": 1062,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "стулья омск",
+    "messageType": "wordstat_analysis",
+    "result": "success",
+    "phrase": "стулья омск"
+  },
+  {
+    "id": "mii9bgu9xe8cqk5iy88",
+    "timestamp": "2025-11-28T02:42:14.913Z",
+    "messageId": 1065,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "стулья омск",
+    "messageType": "wordstat_analysis",
+    "result": "success",
+    "phrase": "стулья омск"
+  },
+  {
+    "id": "mii9lrizjpya7qh543o",
+    "timestamp": "2025-11-28T02:50:15.323Z",
+    "messageId": 1068,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "стулья омск",
+    "messageType": "wordstat_analysis",
+    "result": "success",
+    "phrase": "стулья омск"
+  },
+  {
+    "id": "mii9n1x9f3yyuzk8ov",
+    "timestamp": "2025-11-28T02:51:15.453Z",
+    "messageId": 1071,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "стулья",
+    "messageType": "wordstat_analysis",
+    "result": "success",
+    "phrase": "стулья"
+  },
+  {
+    "id": "mii9nkytq8n3j6lz4yp",
+    "timestamp": "2025-11-28T02:51:40.133Z",
+    "messageId": 1074,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "seo",
+    "messageType": "wordstat_analysis",
+    "result": "success",
+    "phrase": "seo"
+  },
+  {
+    "id": "mii9xg4leeotu5l3tjf",
+    "timestamp": "2025-11-28T02:59:20.421Z",
+    "messageId": 1077,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "стулья омск",
+    "messageType": "wordstat_analysis",
+    "result": "success",
+    "phrase": "стулья омск"
+  },
+  {
+    "id": "miia2aqxrnykh95m59r",
+    "timestamp": "2025-11-28T03:03:06.729Z",
+    "messageId": 1080,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "СТУЛЬЯ",
+    "messageType": "wordstat_analysis",
+    "result": "success",
+    "phrase": "СТУЛЬЯ"
+  },
+  {
+    "id": "miiaymt4n9wo6ouwro",
+    "timestamp": "2025-11-28T03:28:15.352Z",
+    "messageId": 1083,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "/start",
+    "messageType": "command_start",
+    "result": "success"
+  },
+  {
+    "id": "miijrgvnyzioamht79q",
+    "timestamp": "2025-11-28T07:34:37.619Z",
+    "messageId": 1086,
+    "username": "kbaurzhann",
+    "userId": 1264989808,
+    "messageContent": "https://omsk.vsevdom.info/windows/balcony",
+    "messageType": "find_metrica",
+    "result": "success",
+    "url": "https://omsk.vsevdom.info/windows/balcony",
+    "counterId": "37794710",
+    "position": "начало",
+    "ecommerce": {
+      "enabled": true,
+      "type": "dataLayer",
+      "dataLayer": true,
+      "details": "Настроен через dataLayer, Обнаружен dataLayer"
+    },
+    "usedProxy": "direct"
+  },
+  {
+    "id": "miijrmyi8f31woiwxvi",
+    "timestamp": "2025-11-28T07:34:45.498Z",
+    "messageId": 1089,
+    "username": "kbaurzhann",
+    "userId": 1264989808,
+    "messageContent": "https://omsk.vsevdom.info/windows/balcony",
+    "messageType": "command_microdata",
+    "result": "success",
+    "url": "https://omsk.vsevdom.info/windows/balcony",
+    "analysisResult": {
+      "url": "https://omsk.vsevdom.info/windows/balcony",
+      "jsonLd": [],
+      "microdata": {
+        "found": true,
+        "items": [
+          {
+            "type": "http://schema.org/Organization",
+            "properties": {
+              "name": "Всёвдом Омск",
+              "url": "",
+              "address": "Адрес:\n      1-я Путевая улица, дом 100/2\n      Россия\n      Омск\n      Омская область\n      644113",
+              "streetAddress": "1-я Путевая улица, дом 100/2",
+              "addressCountry": "Россия",
+              "addressLocality": "Омск",
+              "addressRegion": "Омская область",
+              "postalCode": "644113",
+              "telephone": "+7 929 858 79 90",
+              "latitude": "54.91686300",
+              "longitude": "73.43561300"
+            },
+            "isValid": true
+          },
+          {
+            "type": "http://schema.org/PostalAddress",
+            "properties": {
+              "streetAddress": "1-я Путевая улица, дом 100/2",
+              "addressCountry": "Россия",
+              "addressLocality": "Омск",
+              "addressRegion": "Омская область",
+              "postalCode": "644113"
+            }
+          },
+          {
+            "type": "http://schema.org/GeoCoordinates",
+            "properties": {
+              "latitude": "54.91686300",
+              "longitude": "73.43561300"
+            }
+          }
+        ],
+        "hasValidItems": true
+      },
+      "openGraph": [
+        {
+          "property": "og:image",
+          "content": "/img/favicon/favicon.ico"
+        }
+      ],
+      "markupQuality": "weak",
+      "errors": []
+    }
+  },
+  {
+    "id": "miixsulgifovl3jwhp",
+    "timestamp": "2025-11-28T14:07:36.677Z",
+    "messageId": 1093,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "стулья",
+    "messageType": "wordstat_analysis",
+    "result": "success",
+    "phrase": "стулья"
+  },
+  {
+    "id": "miixunnlyc6c7dd8y",
+    "timestamp": "2025-11-28T14:09:00.993Z",
+    "messageId": 1096,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "стулья",
+    "messageType": "wordstat_analysis",
+    "result": "success",
+    "phrase": "стулья"
+  },
+  {
+    "id": "miiyaz93yl4vfogwbxr",
+    "timestamp": "2025-11-28T14:21:42.519Z",
+    "messageId": 1099,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "стулья",
+    "messageType": "wordstat_analysis",
+    "result": "success",
+    "phrase": "стулья"
+  },
+  {
+    "id": "miiytug9k8oyemd62j9",
+    "timestamp": "2025-11-28T14:36:22.761Z",
+    "messageId": 1102,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "стулья",
+    "messageType": "wordstat_analysis",
+    "result": "success",
+    "phrase": "стулья"
+  },
+  {
+    "id": "miizqiv1nlxrzw0cj8",
+    "timestamp": "2025-11-28T15:01:47.389Z",
+    "messageId": 1105,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "стулья",
+    "messageType": "wordstat_analysis",
+    "result": "success",
+    "phrase": "стулья"
+  },
+  {
+    "id": "miizzgr1dwdrknmaplq",
+    "timestamp": "2025-11-28T15:08:44.557Z",
+    "messageId": 1108,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "стулья",
+    "messageType": "wordstat_analysis",
+    "result": "error",
+    "error": "getWordstatData is not defined",
+    "phrase": "стулья"
+  },
+  {
+    "id": "mij00bz2klhwfw0wqs",
+    "timestamp": "2025-11-28T15:09:25.022Z",
+    "messageId": 1111,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "Омск",
+    "messageType": "wordstat_analysis",
+    "result": "success",
+    "phrase": "Омск"
+  },
+  {
+    "id": "mij0jgngdnqejqojrp5",
+    "timestamp": "2025-11-28T15:24:17.548Z",
+    "messageId": 1114,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "test",
+    "messageType": "wordstat_analysis",
+    "result": "success",
+    "phrase": "test"
+  },
+  {
+    "id": "mij0qvzm283bgg85uv4",
+    "timestamp": "2025-11-28T15:30:04.018Z",
+    "messageId": 1117,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "test",
+    "messageType": "wordstat_analysis",
+    "result": "success",
+    "phrase": "test"
+  },
+  {
+    "id": "mij477mc6xij8j3wufy",
+    "timestamp": "2025-11-28T17:06:44.436Z",
+    "messageId": 1120,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "тест",
+    "messageType": "wordstat_analysis",
+    "result": "success",
+    "phrase": "тест"
+  },
+  {
+    "id": "mijakx6d4mlvhozsyup",
+    "timestamp": "2025-11-28T20:05:21.781Z",
+    "messageId": 1123,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "ntcn",
+    "messageType": "wordstat_analysis",
+    "result": "success",
+    "phrase": "ntcn"
+  },
+  {
+    "id": "mijamrmjyv5a3749xdr",
+    "timestamp": "2025-11-28T20:06:47.899Z",
+    "messageId": 1126,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "test",
+    "messageType": "wordstat_analysis",
+    "result": "success",
+    "phrase": "test"
+  },
+  {
+    "id": "mijb3uz5hn43t6dewla",
+    "timestamp": "2025-11-28T20:20:05.393Z",
+    "messageId": 1129,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "https://вадим.мазур.рф",
+    "messageType": "command_microdata",
+    "result": "success",
+    "url": "https://вадим.мазур.рф",
+    "analysisResult": {
+      "url": "https://вадим.мазур.рф",
+      "jsonLd": [],
+      "microdata": {
+        "found": false,
+        "items": [],
+        "hasValidItems": false
+      },
+      "openGraph": [
+        {
+          "property": "og:description",
+          "content": "Обучение нейросетям и автоматизации с Вадимом Мазуром. ChatGPT, Midjourney, n8n, интеграция ИИ в отделы - маркетинг, продажи и др. Практика и рост бизнеса."
+        },
+        {
+          "property": "og:locale",
+          "content": "ru_RU"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Сибирская студия разработчиков"
+        },
+        {
+          "property": "og:title",
+          "content": "Главная страница"
+        },
+        {
+          "property": "og:updated_time",
+          "content": "28.11.2025 23:20:04"
+        },
+        {
+          "property": "og:url",
+          "content": "https://xn--80adhqu.xn--80aonso.xn--p1ai/"
+        }
+      ],
+      "markupQuality": "weak",
+      "errors": []
+    }
+  },
+  {
+    "id": "mijb6xoaohrm9ofdgp",
+    "timestamp": "2025-11-28T20:22:28.858Z",
+    "messageId": 1132,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "https://omsk.vsevdom.info/windows",
+    "messageType": "command_microdata",
+    "result": "success",
+    "url": "https://omsk.vsevdom.info/windows",
+    "analysisResult": {
+      "url": "https://omsk.vsevdom.info/windows",
+      "jsonLd": [],
+      "microdata": {
+        "found": false,
+        "items": [],
+        "hasValidItems": false
+      },
+      "openGraph": [
+        {
+          "property": "og:image",
+          "content": "/img/favicon/favicon.ico"
+        }
+      ],
+      "markupQuality": "weak",
+      "errors": []
+    }
+  },
+  {
+    "id": "mijb7m8sbdofxx6x1p",
+    "timestamp": "2025-11-28T20:23:00.700Z",
+    "messageId": 1135,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "https://omsk.vsevdom.info/windows/balcony",
+    "messageType": "command_microdata",
+    "result": "success",
+    "url": "https://omsk.vsevdom.info/windows/balcony",
+    "analysisResult": {
+      "url": "https://omsk.vsevdom.info/windows/balcony",
+      "jsonLd": [],
+      "microdata": {
+        "found": true,
+        "items": [
+          {
+            "type": "http://schema.org/Organization",
+            "properties": {
+              "name": "Всёвдом Омск",
+              "url": "",
+              "address": "Адрес:\n      1-я Путевая улица, дом 100/2\n      Россия\n      Омск\n      Омская область\n      644113",
+              "streetAddress": "1-я Путевая улица, дом 100/2",
+              "addressCountry": "Россия",
+              "addressLocality": "Омск",
+              "addressRegion": "Омская область",
+              "postalCode": "644113",
+              "telephone": "+7 929 858 79 90",
+              "latitude": "54.91686300",
+              "longitude": "73.43561300"
+            },
+            "isValid": true
+          },
+          {
+            "type": "http://schema.org/PostalAddress",
+            "properties": {
+              "streetAddress": "1-я Путевая улица, дом 100/2",
+              "addressCountry": "Россия",
+              "addressLocality": "Омск",
+              "addressRegion": "Омская область",
+              "postalCode": "644113"
+            }
+          },
+          {
+            "type": "http://schema.org/GeoCoordinates",
+            "properties": {
+              "latitude": "54.91686300",
+              "longitude": "73.43561300"
+            }
+          }
+        ],
+        "hasValidItems": true
+      },
+      "openGraph": [
+        {
+          "property": "og:image",
+          "content": "/img/favicon/favicon.ico"
+        }
+      ],
+      "markupQuality": "weak",
+      "errors": []
+    }
+  },
+  {
+    "id": "mik7bins37aa3iarbhv",
+    "timestamp": "2025-11-29T11:21:50.392Z",
+    "messageId": 1138,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "Жан Омск",
+    "messageType": "wordstat_analysis",
+    "result": "success",
+    "phrase": "Жан Омск"
+  },
+  {
+    "id": "mik7ca5l80431j9shli",
+    "timestamp": "2025-11-29T11:22:26.026Z",
+    "messageId": 1141,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "Карибжанов Бауржан",
+    "messageType": "wordstat_analysis",
+    "result": "success",
+    "phrase": "Карибжанов Бауржан"
+  },
+  {
+    "id": "mikh1pr9qnq468o953",
+    "timestamp": "2025-11-29T15:54:09.189Z",
+    "messageId": 1144,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "Купить джинсы омск",
+    "messageType": "wordstat_analysis",
+    "result": "success",
+    "phrase": "Купить джинсы омск"
+  },
+  {
+    "id": "mikn2i82xv5ek3j66xb",
+    "timestamp": "2025-11-29T18:42:43.778Z",
+    "messageId": 1147,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "https://omsk.vsevdom.info/windows/balcony",
+    "messageType": "command_microdata",
+    "result": "success",
+    "url": "https://omsk.vsevdom.info/windows/balcony",
+    "analysisResult": {
+      "url": "https://omsk.vsevdom.info/windows/balcony",
+      "jsonLd": [],
+      "microdata": {
+        "found": true,
+        "items": [
+          {
+            "type": "http://schema.org/Organization",
+            "properties": {
+              "name": "Всёвдом Омск",
+              "url": "",
+              "address": "Адрес:\n      1-я Путевая улица, дом 100/2\n      Россия\n      Омск\n      Омская область\n      644113",
+              "streetAddress": "1-я Путевая улица, дом 100/2",
+              "addressCountry": "Россия",
+              "addressLocality": "Омск",
+              "addressRegion": "Омская область",
+              "postalCode": "644113",
+              "telephone": "+7 929 858 79 90",
+              "latitude": "54.91686300",
+              "longitude": "73.43561300"
+            },
+            "isValid": true
+          },
+          {
+            "type": "http://schema.org/PostalAddress",
+            "properties": {
+              "streetAddress": "1-я Путевая улица, дом 100/2",
+              "addressCountry": "Россия",
+              "addressLocality": "Омск",
+              "addressRegion": "Омская область",
+              "postalCode": "644113"
+            }
+          },
+          {
+            "type": "http://schema.org/GeoCoordinates",
+            "properties": {
+              "latitude": "54.91686300",
+              "longitude": "73.43561300"
+            }
+          }
+        ],
+        "hasValidItems": true
+      },
+      "openGraph": [
+        {
+          "property": "og:image",
+          "content": "/img/favicon/favicon.ico"
+        }
+      ],
+      "markupQuality": "weak",
+      "errors": []
+    }
+  },
+  {
+    "id": "min5atm00z2xu3tyvpni",
+    "timestamp": "2025-12-01T12:48:37.224Z",
+    "messageId": 1150,
+    "username": "indbiker",
+    "userId": 1310050122,
+    "messageContent": "/start",
+    "messageType": "command_start",
+    "result": "success"
+  },
+  {
+    "id": "min5avmbegv8b9rdos",
+    "timestamp": "2025-12-01T12:48:39.827Z",
+    "messageId": 1151,
+    "username": "indbiker",
+    "userId": 1310050122,
+    "messageContent": "https://www.mfua.ru/",
+    "messageType": "find_metrica",
+    "result": "success",
+    "url": "https://www.mfua.ru/",
+    "counterId": "1092027",
+    "position": "начало",
+    "ecommerce": {
+      "enabled": false,
+      "type": null,
+      "dataLayer": false,
+      "details": "Ecommerce не настроен"
+    },
+    "usedProxy": "direct"
+  },
+  {
+    "id": "min5c143mm864nldth",
+    "timestamp": "2025-12-01T12:49:33.603Z",
+    "messageId": 1155,
+    "username": "kbaurzhann",
+    "userId": 1264989808,
+    "messageContent": "https://omsk.vsevdom.info/windows/balcony",
+    "messageType": "find_metrica",
+    "result": "success",
+    "url": "https://omsk.vsevdom.info/windows/balcony",
+    "counterId": "37794710",
+    "position": "начало",
+    "ecommerce": {
+      "enabled": true,
+      "type": "dataLayer",
+      "dataLayer": true,
+      "details": "Настроен через dataLayer, Обнаружен dataLayer"
+    },
+    "usedProxy": "direct"
+  },
+  {
+    "id": "min5eajfaajlchfwqot",
+    "timestamp": "2025-12-01T12:51:19.131Z",
+    "messageId": 1158,
+    "username": "kbaurzhann",
+    "userId": 1264989808,
+    "messageContent": "Купить джинсы",
+    "messageType": "wordstat_analysis",
+    "result": "success",
+    "phrase": "Купить джинсы"
+  },
+  {
+    "id": "min5iz3eoj5bz8axq4",
+    "timestamp": "2025-12-01T12:54:57.578Z",
+    "messageId": 1162,
+    "username": "Svetlanapeninav",
+    "userId": 1908658400,
+    "messageContent": "https://yarvtormet.ru/",
+    "messageType": "find_metrica",
+    "result": "success",
+    "url": "https://yarvtormet.ru/",
+    "counterId": "36683700",
+    "position": "неизвестно",
+    "ecommerce": {
+      "enabled": false,
+      "type": null,
+      "dataLayer": false,
+      "details": "Ecommerce не настроен"
+    },
+    "usedProxy": "direct"
+  },
+  {
+    "id": "min5kym9p4awpnegeto",
+    "timestamp": "2025-12-01T12:56:30.273Z",
+    "messageId": 1166,
+    "username": "kbaurzhann",
+    "userId": 1264989808,
+    "messageContent": "https://yarvtormet.ru/",
+    "messageType": "find_metrica",
+    "result": "success",
+    "url": "https://yarvtormet.ru/",
+    "counterId": "36683700",
+    "position": "неизвестно",
+    "ecommerce": {
+      "enabled": false,
+      "type": null,
+      "dataLayer": false,
+      "details": "Ecommerce не настроен"
+    },
+    "usedProxy": "direct"
+  },
+  {
+    "id": "min5vi2nex6n3zekdoo",
+    "timestamp": "2025-12-01T13:04:42.047Z",
+    "messageId": 1169,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "https://omsk.vsevdom.info/windows/balcony",
+    "messageType": "find_metrica",
+    "result": "success",
+    "url": "https://omsk.vsevdom.info/windows/balcony",
+    "counterId": "37794710",
+    "position": "начало",
+    "ecommerce": {
+      "enabled": true,
+      "type": "dataLayer",
+      "dataLayer": true,
+      "details": "Настроен через dataLayer, Обнаружен dataLayer"
+    },
+    "usedProxy": "direct"
+  },
+  {
+    "id": "min5y4b98d8m3vdgx26",
+    "timestamp": "2025-12-01T13:06:44.182Z",
+    "messageId": 1172,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "https://yarvtormet.ru/",
+    "messageType": "find_metrica",
+    "result": "success",
+    "url": "https://yarvtormet.ru/",
+    "counterId": "36683700",
+    "position": "неизвестно",
+    "ecommerce": {
+      "enabled": false,
+      "type": null,
+      "dataLayer": false,
+      "details": "Ecommerce не настроен"
+    },
+    "usedProxy": "direct"
+  },
+  {
+    "id": "min69my7vofrp98i7d",
+    "timestamp": "2025-12-01T13:15:41.551Z",
+    "messageId": 1175,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "https://yarvtormet.ru/",
+    "messageType": "find_metrica",
+    "result": "success",
+    "url": "https://yarvtormet.ru/",
+    "counterId": "36683700",
+    "position": "середина",
+    "ecommerce": {
+      "enabled": false,
+      "type": null,
+      "dataLayer": false,
+      "details": "Ecommerce не настроен"
+    },
+    "usedProxy": "direct"
+  },
+  {
+    "id": "min6lrodq9gp1dedsz",
+    "timestamp": "2025-12-01T13:25:07.549Z",
+    "messageId": 1178,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "https://yarvtormet.ru/",
+    "messageType": "find_metrica",
+    "result": "not_found",
+    "url": "https://yarvtormet.ru/"
+  },
+  {
+    "id": "min6m6tsfsvpojk7v8",
+    "timestamp": "2025-12-01T13:25:27.184Z",
+    "messageId": 1181,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "https://omsk.vsevdom.info/windows/balcony",
+    "messageType": "find_metrica",
+    "result": "success",
+    "url": "https://omsk.vsevdom.info/windows/balcony",
+    "counterId": "37794710",
+    "position": "начало",
+    "ecommerce": {
+      "enabled": true,
+      "type": "dataLayer",
+      "dataLayer": true,
+      "details": "Настроен через dataLayer, Обнаружен dataLayer"
+    },
+    "usedProxy": "direct"
+  },
+  {
+    "id": "min6vczu08ep8zd362fv",
+    "timestamp": "2025-12-01T13:32:35.082Z",
+    "messageId": 1184,
+    "username": "indbiker",
+    "userId": 1310050122,
+    "messageContent": "/start",
+    "messageType": "command_start",
+    "result": "success"
+  },
+  {
+    "id": "min9wvav90meqyl08us",
+    "timestamp": "2025-12-01T14:57:44.311Z",
+    "messageId": 1186,
+    "username": "indbiker",
+    "userId": 1310050122,
+    "messageContent": "https://nevsky32.ru/",
+    "messageType": "command_microdata",
+    "result": "success",
+    "url": "https://nevsky32.ru/",
+    "analysisResult": {
+      "url": "https://nevsky32.ru/",
+      "jsonLd": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "WebPage",
+                "@id": "https://nevsky32.ru/",
+                "url": "https://nevsky32.ru/",
+                "name": "Отели &quot;Catherine Hotels&quot;, г. Санкт-Петербург - официальный cайт",
+                "isPartOf": {
+                  "@id": "https://nevsky32.ru/#website"
+                },
+                "about": {
+                  "@id": "https://nevsky32.ru/#organization"
+                },
+                "datePublished": "2025-05-23T15:41:01+00:00",
+                "dateModified": "2025-11-19T14:14:16+00:00",
+                "description": "Catherine Hotel 4*. Настоящий комфорт и высококлассный сервис в самом центре Невского проспекта. Гостиницы в самом центре Санкт-Петербурга. Рядом метро «Гостиный двор» и «Невский проспект». Официальный сайт - бронирование номеров онлайн. Отель возле Эрмитажа.",
+                "breadcrumb": {
+                  "@id": "https://nevsky32.ru/#breadcrumb"
+                },
+                "inLanguage": "ru-RU",
+                "potentialAction": [
+                  {
+                    "@type": "ReadAction",
+                    "target": [
+                      "https://nevsky32.ru/"
+                    ]
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "@id": "https://nevsky32.ru/#breadcrumb",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Главная страница"
+                  }
+                ]
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://nevsky32.ru/#website",
+                "url": "https://nevsky32.ru/",
+                "name": "Отели \"Catherine Hotel\" в самом центре Санкт-Петербурга",
+                "description": "Catherine Hotel 4*. Настоящий комфорт и высококлассный сервис в самом центре Невского проспекта.  Гостиницы в самом центре Санкт-Петербурга. Рядом метро «Гостиный двор» и «Невский проспект». Официальный сайт - бронирование номеров онлайн. Отель возле Эрмитажа.",
+                "publisher": {
+                  "@id": "https://nevsky32.ru/#organization"
+                },
+                "alternateName": "Отели \"Catherine Hotel\" в СПб",
+                "potentialAction": [
+                  {
+                    "@type": "SearchAction",
+                    "target": {
+                      "@type": "EntryPoint",
+                      "urlTemplate": "https://nevsky32.ru/?s={search_term_string}"
+                    },
+                    "query-input": "required name=search_term_string"
+                  }
+                ],
+                "inLanguage": "ru-RU"
+              },
+              {
+                "@type": "Organization",
+                "@id": "https://nevsky32.ru/#organization",
+                "name": "Отели \"Catherine Hotel\" в Санкт-Петербурге",
+                "alternateName": "Отели \"Catherine Hotel\" в Санкт-Петербурге",
+                "url": "https://nevsky32.ru/",
+                "logo": {
+                  "@type": "ImageObject",
+                  "inLanguage": "ru-RU",
+                  "@id": "https://nevsky32.ru/#/schema/logo/image/",
+                  "url": "https://nevsky32.ru/wp-content/uploads/2025/05/fav256.png",
+                  "contentUrl": "https://nevsky32.ru/wp-content/uploads/2025/05/fav256.png",
+                  "width": 256,
+                  "height": 256,
+                  "caption": "Отели \"Catherine Hotel\" в Санкт-Петербурге"
+                },
+                "image": {
+                  "@id": "https://nevsky32.ru/#/schema/logo/image/"
+                }
+              }
+            ]
+          },
+          "type": null,
+          "isValid": false,
+          "completeness": 0,
+          "missingFields": []
+        }
+      ],
+      "microdata": {
+        "found": false,
+        "items": [],
+        "hasValidItems": false
+      },
+      "openGraph": [
+        {
+          "property": "og:locale",
+          "content": "ru_RU"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "property": "og:title",
+          "content": "Отели \"Catherine Hotels\", г. Санкт-Петербург - официальный cайт"
+        },
+        {
+          "property": "og:description",
+          "content": "Catherine Hotel 4*. Настоящий комфорт и высококлассный сервис в самом центре Невского проспекта. Гостиницы в самом центре Санкт-Петербурга. Рядом метро «Гостиный двор» и «Невский проспект». Официальный сайт - бронирование номеров онлайн. Отель возле Эрмитажа."
+        },
+        {
+          "property": "og:url",
+          "content": "https://nevsky32.ru/"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Отели \"Catherine Hotels\", г. Санкт-Петербург - официальный cайт"
+        },
+        {
+          "property": "og:image",
+          "content": "https://nevsky32.ru/wp-content/uploads/2025/05/logo-gold.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "400"
+        },
+        {
+          "property": "og:image:height",
+          "content": "168"
+        },
+        {
+          "property": "og:image:type",
+          "content": "image/png"
+        }
+      ],
+      "markupQuality": "weak",
+      "errors": []
+    }
+  },
+  {
+    "id": "min9x8swfk78p5kth0b",
+    "timestamp": "2025-12-01T14:58:01.808Z",
+    "messageId": 1189,
+    "username": "indbiker",
+    "userId": 1310050122,
+    "messageContent": "https://nevsky32.ru/",
+    "messageType": "find_metrica",
+    "result": "success",
+    "url": "https://nevsky32.ru/",
+    "counterId": "90649637",
+    "position": "начало",
+    "ecommerce": {
+      "enabled": true,
+      "type": "dataLayer",
+      "dataLayer": true,
+      "details": "Настроен через dataLayer, Обнаружен dataLayer"
+    },
+    "usedProxy": "direct"
+  },
+  {
+    "id": "mina2ddzl62a2n9f62o",
+    "timestamp": "2025-12-01T15:02:01.031Z",
+    "messageId": 1192,
+    "username": "amaratovna",
+    "userId": 640419412,
+    "messageContent": "/start",
+    "messageType": "command_start",
+    "result": "success"
+  },
+  {
+    "id": "mina3nycbsechmp63go",
+    "timestamp": "2025-12-01T15:03:01.380Z",
+    "messageId": 1194,
+    "username": "SidelAA",
+    "userId": 491579806,
+    "messageContent": "/start",
+    "messageType": "command_start",
+    "result": "success"
+  },
+  {
+    "id": "minaewydw2t3fwsve9o",
+    "timestamp": "2025-12-01T15:11:46.261Z",
+    "messageId": 1196,
+    "username": "kbaurzhann",
+    "userId": 1264989808,
+    "messageContent": "купить порно",
+    "messageType": "wordstat_analysis",
+    "result": "success",
+    "phrase": "купить порно"
+  },
+  {
+    "id": "minahqc589uzp9qj1i",
+    "timestamp": "2025-12-01T15:13:57.653Z",
+    "messageId": 1199,
+    "username": "kbaurzhann",
+    "userId": 1264989808,
+    "messageContent": "Розы красные 101 шт 80 см",
+    "messageType": "wordstat_analysis",
+    "result": "success",
+    "phrase": "Розы красные 101 шт 80 см"
+  },
+  {
+    "id": "minai0jf3awmkdxjuvv",
+    "timestamp": "2025-12-01T15:14:10.875Z",
+    "messageId": 1204,
+    "username": "kbaurzhann",
+    "userId": 1264989808,
+    "messageContent": "Розы красные 101 шт",
+    "messageType": "wordstat_analysis",
+    "result": "success",
+    "phrase": "Розы красные 101 шт"
+  },
+  {
+    "id": "minailblhxnrfz6w2sj",
+    "timestamp": "2025-12-01T15:14:37.809Z",
+    "messageId": 1207,
+    "username": "kbaurzhann",
+    "userId": 1264989808,
+    "messageContent": "101 роза красная роза",
+    "messageType": "wordstat_analysis",
+    "result": "success",
+    "phrase": "101 роза красная роза"
+  },
+  {
+    "id": "minc0xwlwq68o3wput",
+    "timestamp": "2025-12-01T15:56:53.541Z",
+    "messageId": 1211,
+    "username": "kbaurzhann",
+    "userId": 1264989808,
+    "messageContent": "https://yarvtormet.ru/",
+    "messageType": "find_metrica",
+    "result": "not_found",
+    "url": "https://yarvtormet.ru/"
+  },
+  {
+    "id": "minc1a5z27fz8sv2hzi",
+    "timestamp": "2025-12-01T15:57:09.431Z",
+    "messageId": 1214,
+    "username": "kbaurzhann",
+    "userId": 1264989808,
+    "messageContent": "https://nevsky32.ru/",
+    "messageType": "find_metrica",
+    "result": "success",
+    "url": "https://nevsky32.ru/",
+    "counterId": "90649637",
+    "position": "начало",
+    "ecommerce": {
+      "enabled": true,
+      "type": "dataLayer",
+      "dataLayer": true,
+      "details": "Настроен через dataLayer, Обнаружен dataLayer"
+    },
+    "usedProxy": "direct"
+  },
+  {
+    "id": "mincniidqjj272ap9yj",
+    "timestamp": "2025-12-01T16:14:26.677Z",
+    "messageId": 1218,
+    "username": "Nevzoroff_Roman",
+    "userId": 612226178,
+    "messageContent": "/start",
+    "messageType": "command_start",
+    "result": "success"
+  },
+  {
+    "id": "mind026tm1jzedkj11t",
+    "timestamp": "2025-12-01T16:24:12.053Z",
+    "messageId": 1220,
+    "username": "m_eletskikh",
+    "userId": 1848095067,
+    "messageContent": "/start",
+    "messageType": "command_start",
+    "result": "success"
+  },
+  {
+    "id": "mind46pbanq7sgm0s6",
+    "timestamp": "2025-12-01T16:27:24.527Z",
+    "messageId": 1222,
+    "username": "egorzr58",
+    "userId": 6443815569,
+    "messageContent": "/start",
+    "messageType": "command_start",
+    "result": "success"
+  },
+  {
+    "id": "mind4mkbqcsryz9jj58",
+    "timestamp": "2025-12-01T16:27:45.083Z",
+    "messageId": 1224,
+    "username": "egorzr58",
+    "userId": 6443815569,
+    "messageContent": "Квартира",
+    "messageType": "wordstat_analysis",
+    "result": "success",
+    "phrase": "Квартира"
+  },
+  {
+    "id": "mio60ww7puq04x9upi",
+    "timestamp": "2025-12-02T05:56:40.711Z",
+    "messageId": 1229,
+    "username": "kbaurzhann",
+    "userId": 1264989808,
+    "messageContent": "Купить платье омск",
+    "messageType": "wordstat_analysis",
+    "result": "success",
+    "phrase": "Купить платье омск"
+  },
+  {
+    "id": "mio9ev4i0x0brvh05299",
+    "timestamp": "2025-12-02T07:31:30.450Z",
+    "messageId": 1237,
+    "username": "Daschaio",
+    "userId": 5165305994,
+    "messageContent": "/start",
+    "messageType": "command_start",
+    "result": "success"
+  },
+  {
+    "id": "miob5bjfmpr6jrf2vmm",
+    "timestamp": "2025-12-02T08:20:04.395Z",
+    "messageId": 1241,
+    "username": "kbaurzhann",
+    "userId": 1264989808,
+    "messageContent": "https://ellfix.ru/",
+    "messageType": "command_microdata",
+    "result": "success",
+    "url": "https://ellfix.ru/",
+    "analysisResult": {
+      "url": "https://ellfix.ru/",
+      "jsonLd": [],
+      "microdata": {
+        "found": true,
+        "items": [
+          {
+            "type": "http://schema.org/ImageObject",
+            "properties": {
+              "image": "https://static.tildacdn.pub/tild3736-3037-4334-b863-353562353039/d946dbce69a24e0288d5.jpg"
+            }
+          },
+          {
+            "type": "http://schema.org/ImageObject",
+            "properties": {
+              "image": "https://static.tildacdn.pub/tild6134-6238-4132-a565-393138306434/pPo78NiRL5QBsjDxszug.jpg"
+            }
+          },
+          {
+            "type": "http://schema.org/ImageObject",
+            "properties": {
+              "image": "https://static.tildacdn.pub/tild6336-3661-4366-b137-386534336262/ePE-gJeuJu8rNc5IU01m.jpg"
+            }
+          },
+          {
+            "type": "http://schema.org/ImageObject",
+            "properties": {
+              "image": "https://static.tildacdn.pub/tild6366-3665-4235-a632-363361386236/pIyIuuJXKhPGZIf7Woen.jpg"
+            }
+          },
+          {
+            "type": "http://schema.org/ImageObject",
+            "properties": {
+              "image": "https://static.tildacdn.pub/tild3436-6361-4333-b735-656263383930/Bj-fonn1C2p1DAzmPZ_f.jpg"
+            }
+          },
+          {
+            "type": "http://schema.org/ImageObject",
+            "properties": {
+              "image": "https://static.tildacdn.pub/tild3934-6437-4632-b864-326661343032/276.jpg"
+            }
+          },
+          {
+            "type": "http://schema.org/ImageObject",
+            "properties": {
+              "image": "https://static.tildacdn.pub/tild6563-3336-4730-b664-636138393632/291.jpg"
+            }
+          },
+          {
+            "type": "http://schema.org/ImageObject",
+            "properties": {
+              "image": "https://static.tildacdn.pub/tild6333-6431-4433-b939-643432366238/bwF0Fo5YjBd6EapFBl0c.jpg"
+            }
+          },
+          {
+            "type": "http://schema.org/ImageObject",
+            "properties": {
+              "image": "https://static.tildacdn.pub/tild3663-3439-4566-a331-373133383036/279.jpg"
+            }
+          },
+          {
+            "type": "http://schema.org/ImageObject",
+            "properties": {
+              "image": "https://static.tildacdn.pub/tild3435-3432-4333-b138-353137366362/IvxeXGVA0_4V3o8Z5UiF.jpg"
+            }
+          },
+          {
+            "type": "http://schema.org/ImageObject",
+            "properties": {
+              "image": "https://static.tildacdn.pub/tild6531-3363-4533-b965-356265613064/27311.jpg"
+            }
+          }
+        ],
+        "hasValidItems": false
+      },
+      "openGraph": [
+        {
+          "property": "og:url",
+          "content": "http://ellfix.ru"
+        },
+        {
+          "property": "og:title",
+          "content": "Лакомства для собак: вкусно и полезно!"
+        },
+        {
+          "property": "og:description",
+          "content": ""
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "property": "og:image",
+          "content": "https://thb.tildacdn.pub/tild6434-3537-4535-b130-626131323739/-/resize/504x/noroot.png"
+        }
+      ],
+      "markupQuality": "weak",
+      "errors": []
+    }
+  },
+  {
+    "id": "miob5f5ywn8rqyhkfg8",
+    "timestamp": "2025-12-02T08:20:09.094Z",
+    "messageId": 1244,
+    "username": "kbaurzhann",
+    "userId": 1264989808,
+    "messageContent": "https://ellfix.ru/",
+    "messageType": "find_metrica",
+    "result": "not_found",
+    "url": "https://ellfix.ru/"
+  },
+  {
+    "id": "mioevuaa8vou6xhrvg7",
+    "timestamp": "2025-12-02T10:04:40.594Z",
+    "messageId": 1248,
+    "username": "kbaurzhann",
+    "userId": 1264989808,
+    "messageContent": "https://vedvision.ru/",
+    "messageType": "find_metrica",
+    "result": "success",
+    "url": "https://vedvision.ru/",
+    "counterId": "103532274",
+    "position": "начало",
+    "ecommerce": {
+      "enabled": true,
+      "type": "dataLayer",
+      "dataLayer": true,
+      "details": "Настроен через dataLayer, Обнаружен dataLayer"
+    },
+    "usedProxy": "direct"
+  },
+  {
+    "id": "miof0e4002afprbpo7xv",
+    "timestamp": "2025-12-02T10:08:12.912Z",
+    "messageId": 1252,
+    "username": "kbaurzhann",
+    "userId": 1264989808,
+    "messageContent": "https://vedvision.ru/",
+    "messageType": "command_microdata",
+    "result": "success",
+    "url": "https://vedvision.ru/",
+    "analysisResult": {
+      "url": "https://vedvision.ru/",
+      "jsonLd": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "WebPage",
+                "@id": "https://vedvision.ru/",
+                "url": "https://vedvision.ru/",
+                "name": "Курс Китай без границ - ВЭД для начинающих",
+                "isPartOf": {
+                  "@id": "https://vedvision.ru/#website"
+                },
+                "primaryImageOfPage": {
+                  "@id": "https://vedvision.ru/#primaryimage"
+                },
+                "image": {
+                  "@id": "https://vedvision.ru/#primaryimage"
+                },
+                "thumbnailUrl": "https://vedvision.ru/wp-content/uploads/2025/07/PROMO.jpg",
+                "datePublished": "2025-07-28T06:26:25+00:00",
+                "dateModified": "2025-11-13T07:27:14+00:00",
+                "breadcrumb": {
+                  "@id": "https://vedvision.ru/#breadcrumb"
+                },
+                "inLanguage": "ru-RU",
+                "potentialAction": [
+                  {
+                    "@type": "ReadAction",
+                    "target": [
+                      "https://vedvision.ru/"
+                    ]
+                  }
+                ]
+              },
+              {
+                "@type": "ImageObject",
+                "inLanguage": "ru-RU",
+                "@id": "https://vedvision.ru/#primaryimage",
+                "url": "https://vedvision.ru/wp-content/uploads/2025/07/PROMO.jpg",
+                "contentUrl": "https://vedvision.ru/wp-content/uploads/2025/07/PROMO.jpg",
+                "width": 1200,
+                "height": 630
+              },
+              {
+                "@type": "BreadcrumbList",
+                "@id": "https://vedvision.ru/#breadcrumb",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Главная страница"
+                  }
+                ]
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://vedvision.ru/#website",
+                "url": "https://vedvision.ru/",
+                "name": "ВЭД для начинающих",
+                "description": "",
+                "potentialAction": [
+                  {
+                    "@type": "SearchAction",
+                    "target": {
+                      "@type": "EntryPoint",
+                      "urlTemplate": "https://vedvision.ru/?s={search_term_string}"
+                    },
+                    "query-input": {
+                      "@type": "PropertyValueSpecification",
+                      "valueRequired": true,
+                      "valueName": "search_term_string"
+                    }
+                  }
+                ],
+                "inLanguage": "ru-RU"
+              }
+            ]
+          },
+          "type": null,
+          "isValid": false,
+          "completeness": 0,
+          "missingFields": []
+        }
+      ],
+      "microdata": {
+        "found": false,
+        "items": [],
+        "hasValidItems": false
+      },
+      "openGraph": [
+        {
+          "property": "og:locale",
+          "content": "ru_RU"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "property": "og:title",
+          "content": "Курс Китай без границ - ВЭД для начинающих"
+        },
+        {
+          "property": "og:description",
+          "content": "китай без границ Николай грицай Николай грицай китай без границ вэд начинающим Подробнее о курсе Освойте ключевые навыки для легальных и прибыльных поставок из Китая в 2025 году. Этот курс — ваше практическое руководство по внешнеэкономической деятельности с Китаем. Вы получите актуальные знания и отработаете навыки, чтобы уверенно преодолевать современные барьеры: санкции, логистику, риски и […]"
+        },
+        {
+          "property": "og:url",
+          "content": "https://vedvision.ru/"
+        },
+        {
+          "property": "og:site_name",
+          "content": "ВЭД для начинающих"
+        },
+        {
+          "property": "og:image",
+          "content": "https://vedvision.ru/wp-content/uploads/2025/07/PROMO.jpg"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:type",
+          "content": "image/jpeg"
+        }
+      ],
+      "markupQuality": "weak",
+      "errors": []
+    }
+  },
+  {
+    "id": "miof0mrkni06y5y4o69",
+    "timestamp": "2025-12-02T10:08:24.128Z",
+    "messageId": 1255,
+    "username": "kbaurzhann",
+    "userId": 1264989808,
+    "messageContent": "https://vedvision.ru/",
+    "messageType": "find_metrica",
+    "result": "success",
+    "url": "https://vedvision.ru/",
+    "counterId": "103532274",
+    "position": "начало",
+    "ecommerce": {
+      "enabled": true,
+      "type": "dataLayer",
+      "dataLayer": true,
+      "details": "Настроен через dataLayer, Обнаружен dataLayer"
+    },
+    "usedProxy": "direct"
+  },
+  {
+    "id": "miof3h3rkze50ntqaio",
+    "timestamp": "2025-12-02T10:10:36.759Z",
+    "messageId": 1258,
+    "username": "kbaurzhann",
+    "userId": 1264989808,
+    "messageContent": "Джинсы купить",
+    "messageType": "wordstat_analysis",
+    "result": "success",
+    "phrase": "Джинсы купить"
+  },
+  {
+    "id": "miog84siu22fo48kh9j",
+    "timestamp": "2025-12-02T10:42:13.698Z",
+    "messageId": 1261,
+    "username": "kbaurzhann",
+    "userId": 1264989808,
+    "messageContent": "https://vedvision.ru/",
+    "messageType": "find_metrica",
+    "result": "success",
+    "url": "https://vedvision.ru/",
+    "counterId": "103532274",
+    "position": "начало",
+    "ecommerce": {
+      "enabled": true,
+      "type": "dataLayer",
+      "dataLayer": true,
+      "details": "Настроен через dataLayer, Обнаружен dataLayer"
+    },
+    "usedProxy": "direct"
+  },
+  {
+    "id": "miog9pz8ma951upxwf9",
+    "timestamp": "2025-12-02T10:43:27.812Z",
+    "messageId": 1264,
+    "username": "kbaurzhann",
+    "userId": 1264989808,
+    "messageContent": "https://vedvision.ru/",
+    "messageType": "command_microdata",
+    "result": "success",
+    "url": "https://vedvision.ru/",
+    "analysisResult": {
+      "url": "https://vedvision.ru/",
+      "jsonLd": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "WebPage",
+                "@id": "https://vedvision.ru/",
+                "url": "https://vedvision.ru/",
+                "name": "Курс Китай без границ - ВЭД для начинающих",
+                "isPartOf": {
+                  "@id": "https://vedvision.ru/#website"
+                },
+                "primaryImageOfPage": {
+                  "@id": "https://vedvision.ru/#primaryimage"
+                },
+                "image": {
+                  "@id": "https://vedvision.ru/#primaryimage"
+                },
+                "thumbnailUrl": "https://vedvision.ru/wp-content/uploads/2025/07/PROMO.jpg",
+                "datePublished": "2025-07-28T06:26:25+00:00",
+                "dateModified": "2025-11-13T07:27:14+00:00",
+                "breadcrumb": {
+                  "@id": "https://vedvision.ru/#breadcrumb"
+                },
+                "inLanguage": "ru-RU",
+                "potentialAction": [
+                  {
+                    "@type": "ReadAction",
+                    "target": [
+                      "https://vedvision.ru/"
+                    ]
+                  }
+                ]
+              },
+              {
+                "@type": "ImageObject",
+                "inLanguage": "ru-RU",
+                "@id": "https://vedvision.ru/#primaryimage",
+                "url": "https://vedvision.ru/wp-content/uploads/2025/07/PROMO.jpg",
+                "contentUrl": "https://vedvision.ru/wp-content/uploads/2025/07/PROMO.jpg",
+                "width": 1200,
+                "height": 630
+              },
+              {
+                "@type": "BreadcrumbList",
+                "@id": "https://vedvision.ru/#breadcrumb",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Главная страница"
+                  }
+                ]
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://vedvision.ru/#website",
+                "url": "https://vedvision.ru/",
+                "name": "ВЭД для начинающих",
+                "description": "",
+                "potentialAction": [
+                  {
+                    "@type": "SearchAction",
+                    "target": {
+                      "@type": "EntryPoint",
+                      "urlTemplate": "https://vedvision.ru/?s={search_term_string}"
+                    },
+                    "query-input": {
+                      "@type": "PropertyValueSpecification",
+                      "valueRequired": true,
+                      "valueName": "search_term_string"
+                    }
+                  }
+                ],
+                "inLanguage": "ru-RU"
+              }
+            ]
+          },
+          "type": null,
+          "isValid": false,
+          "completeness": 0,
+          "missingFields": []
+        }
+      ],
+      "microdata": {
+        "found": false,
+        "items": [],
+        "hasValidItems": false
+      },
+      "openGraph": [
+        {
+          "property": "og:locale",
+          "content": "ru_RU"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "property": "og:title",
+          "content": "Курс Китай без границ - ВЭД для начинающих"
+        },
+        {
+          "property": "og:description",
+          "content": "китай без границ Николай грицай Николай грицай китай без границ вэд начинающим Подробнее о курсе Освойте ключевые навыки для легальных и прибыльных поставок из Китая в 2025 году. Этот курс — ваше практическое руководство по внешнеэкономической деятельности с Китаем. Вы получите актуальные знания и отработаете навыки, чтобы уверенно преодолевать современные барьеры: санкции, логистику, риски и […]"
+        },
+        {
+          "property": "og:url",
+          "content": "https://vedvision.ru/"
+        },
+        {
+          "property": "og:site_name",
+          "content": "ВЭД для начинающих"
+        },
+        {
+          "property": "og:image",
+          "content": "https://vedvision.ru/wp-content/uploads/2025/07/PROMO.jpg"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:type",
+          "content": "image/jpeg"
+        }
+      ],
+      "markupQuality": "weak",
+      "errors": []
+    }
+  },
+  {
+    "id": "miogcjvh8v5vtkoz46g",
+    "timestamp": "2025-12-02T10:45:39.869Z",
+    "messageId": 1267,
+    "username": "kbaurzhann",
+    "userId": 1264989808,
+    "messageContent": "Купить джинсы",
+    "messageType": "wordstat_analysis",
+    "result": "success",
+    "phrase": "Купить джинсы"
+  },
+  {
+    "id": "mip0l7hvx59g40r423",
+    "timestamp": "2025-12-02T20:12:16.051Z",
+    "messageId": 1272,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "/start",
+    "messageType": "command_start",
+    "result": "success"
+  },
+  {
+    "id": "mip0lym0bua9ejl93ll",
+    "timestamp": "2025-12-02T20:12:51.192Z",
+    "messageId": 1274,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "https://flowwow.com/omsk/",
+    "messageType": "find_metrica",
+    "result": "not_found",
+    "url": "https://flowwow.com/omsk/"
+  },
+  {
+    "id": "mip10ktt95sopmg4uvf",
+    "timestamp": "2025-12-02T20:24:13.169Z",
+    "messageId": 1279,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "/start",
+    "messageType": "command_start",
+    "result": "success"
+  },
+  {
+    "id": "mip19pgo4ztlpa89a88",
+    "timestamp": "2025-12-02T20:31:19.080Z",
+    "messageId": 1340,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "тест",
+    "messageType": "wordstat_analysis",
+    "result": "success",
+    "phrase": "тест"
+  },
+  {
+    "id": "mip1vcmbo36b0niy14i",
+    "timestamp": "2025-12-02T20:48:08.867Z",
+    "messageId": 1343,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "https://dostavkacvetov155.ru/category/bukety-tsvetov/",
+    "messageType": "find_metrica",
+    "result": "success",
+    "url": "https://dostavkacvetov155.ru/category/bukety-tsvetov/",
+    "counterId": "104598963",
+    "position": "начало",
+    "ecommerce": {
+      "enabled": true,
+      "type": "dataLayer",
+      "dataLayer": true,
+      "details": "Настроен через dataLayer, Обнаружен dataLayer"
+    },
+    "usedProxy": "direct"
+  },
+  {
+    "id": "mip2yujr6k6ev6ds8y",
+    "timestamp": "2025-12-02T21:18:51.687Z",
+    "messageId": 1346,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "https://dostavkacvetov155.ru/category/bukety-tsvetov/?",
+    "messageType": "find_metrica",
+    "result": "success",
+    "url": "https://dostavkacvetov155.ru/category/bukety-tsvetov/?",
+    "counterId": "104598963",
+    "position": "начало",
+    "ecommerce": {
+      "enabled": true,
+      "type": "dataLayer",
+      "dataLayer": true,
+      "details": "Настроен через dataLayer, Обнаружен dataLayer"
+    },
+    "usedProxy": "direct"
+  },
+  {
+    "id": "mip3kwigslfjqxi9k3i",
+    "timestamp": "2025-12-02T21:36:00.664Z",
+    "messageId": 1353,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "https://florida55.ru/sbornye-bukety/",
+    "messageType": "find_metrica",
+    "result": "success",
+    "url": "https://florida55.ru/sbornye-bukety/",
+    "counterId": "98498509",
+    "position": "конец",
+    "ecommerce": {
+      "enabled": true,
+      "type": "dataLayer",
+      "dataLayer": true,
+      "details": "Настроен через dataLayer, Обнаружен dataLayer"
+    },
+    "usedProxy": "direct"
+  },
+  {
+    "id": "mip3l5bwgdognuzm28",
+    "timestamp": "2025-12-02T21:36:12.092Z",
+    "messageId": 1357,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "test",
+    "messageType": "wordstat_analysis",
+    "result": "success",
+    "phrase": "test"
+  },
+  {
+    "id": "mipfm1ezyzcao1x2rdg",
+    "timestamp": "2025-12-03T03:12:49.067Z",
+    "messageId": 1360,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "https://florida55.ru/sbornye-bukety/",
+    "messageType": "find_metrica",
+    "result": "success",
+    "url": "https://florida55.ru/sbornye-bukety/",
+    "counterId": "98498509",
+    "position": "конец",
+    "ecommerce": {
+      "enabled": true,
+      "type": "dataLayer",
+      "dataLayer": true,
+      "details": "Настроен через dataLayer, Обнаружен dataLayer"
+    },
+    "usedProxy": "direct"
+  },
+  {
+    "id": "mipfug9ahpzm8xbsy3",
+    "timestamp": "2025-12-03T03:19:21.550Z",
+    "messageId": 1364,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "/start",
+    "messageType": "command_start",
+    "result": "success"
+  },
+  {
+    "id": "mipfv3al23d5wcqi4mt",
+    "timestamp": "2025-12-03T03:19:51.405Z",
+    "messageId": 1366,
+    "username": "bloodrayka",
+    "userId": 6814580524,
+    "messageContent": "/start",
+    "messageType": "command_start",
+    "result": "success"
+  }
+]
